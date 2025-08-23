@@ -1,0 +1,52 @@
+.nav {
+  display: flex;
+ 
+  width: 100%;
+  justify-content: space-between; /* pushes logo left, button right */
+  align-items: center;
+  padding: 18px 20px;
+}
+
+.logo {
+  color: #000000;
+  font-family: "Jost", sans-serif;
+  font-weight: 900;
+  font-size: 1.25rem;
+}
+
+.btn {
+    justify-content: center;
+    background-color: #000000;
+  color: rgb(255, 255, 255);
+  display: flex;
+  align-items: center;
+  text-align: center;
+  gap: 8px; /* space between text and circle */
+  font-size: 1.1rem;
+  font-weight: 500;
+  font-family: "Jost", sans-serif;
+  border: 3px solid black;
+  border-radius: 50px;
+  width: 140px;
+  height: 40px;
+}
+
+/* circle container */
+.arrow-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #505050;
+  border-radius: 50%;
+  width: 24px;   /* increase circle size here */
+  height: 24px;  /* increase circle size here */
+}
+
+/* make arrow fit */
+.arrow-circle svg {
+  width: 18px;   /* arrow size */
+  height: 18px;  /* arrow size */
+}
+span{
+    color: #505050;
+}
